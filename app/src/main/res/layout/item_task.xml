@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/task_item_background"
+    android:layout_marginBottom="12dp"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_task_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Design of App"
+        android:textColor="#ffffff"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tv_task_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="9:30 to 11:30"
+        android:textColor="#ffffff"
+        android:textSize="14sp"
+        android:layout_marginBottom="2dp" />
+
+    <TextView
+        android:id="@+id/tv_task_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="23/04/2025"
+        android:textColor="#ffffff"
+        android:textSize="14sp" />
+
+</LinearLayout>

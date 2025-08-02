@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#2D00C4">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/ViewSetting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Setting"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Profile Edit Button -->
+    <Button
+        android:id="@+id/editProfileEdit"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Profile Edit"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="16dp" />
+
+<!--    &lt;!&ndash; Update Button &ndash;&gt;-->
+<!--    <Button-->
+<!--        android:id="@+id/editUpdate"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="50dp"-->
+<!--        android:text="Update"-->
+<!--        android:textColor="#FFFFFF"-->
+<!--        android:background="@drawable/rounded_button"-->
+<!--        android:layout_marginBottom="16dp" />-->
+
+    <!-- Logout Button -->
+    <Button
+        android:id="@+id/editLogout"
+        android:layout_width="160dp"
+        android:layout_height="50dp"
+        android:text="Logout/signout"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button" />
+</LinearLayout>
